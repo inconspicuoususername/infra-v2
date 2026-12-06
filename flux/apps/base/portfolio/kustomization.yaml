@@ -3,6 +3,7 @@ kind: Kustomization
 namespace: portfolio
 resources:
   - namespace.yaml
-  - pull.secret.yaml     # docker-registry cred for registry.aquilla.dev (SOPS)
-  - secret.yaml          # NEXTAUTH_SECRET + GITHUB_CLIENT_SECRET (SOPS)
-  - helmrelease.yaml     # website chart: flux/charts/website
+  - pull.secret.yaml # docker-registry cred for registry.aquilla.dev (SOPS)
+  - secret.yaml # NEXTAUTH_SECRET + GITHUB_CLIENT_SECRET (SOPS)
+  - helmrelease.yaml # website chart: flux/charts/website
+  - backup.yaml

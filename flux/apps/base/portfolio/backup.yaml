@@ -1,0 +1,17 @@
+apiVersion: backup.davud.io/v1alpha1
+kind: Backup
+metadata:
+  name: portfolio
+spec:
+  target: storagebox
+  jobs:
+    - name: db
+      type: postgresDump
+      schedule: "30 3 * * *"
+      postgres:
+        cnpgCluster: portfolio-db
+    - name: assets
+      type: filesystem
+      schedule: "45 3 * * *"
+      filesystem:
+        pvc: portfolio-assets
