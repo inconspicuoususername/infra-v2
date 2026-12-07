@@ -17,7 +17,7 @@ spec:
   driftDetection:
     mode: enabled
   values:
-    image: registry.aquilla.dev/davud/portfolio:0.0.35
+    image: registry.aquilla.dev/davud/portfolio:0.0.37
     port: 3000
     hosts: [davud.io, www.davud.io]
     database:
@@ -31,5 +31,6 @@ spec:
       NEXTAUTH_URL: https://davud.io
       AUTH_TRUST_HOST: "true"
       GITHUB_CLIENT_ID: Ov23liL0pEUDVhxEPBDh
+      UPLOAD_DIR: /app/assets/uploads
     envFromSecrets:
       - portfolio-secret # NEXTAUTH_SECRET + GITHUB_CLIENT_SECRET + ADMIN_ALLOWLIST
